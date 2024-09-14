@@ -1,8 +1,4 @@
-Here is a sample **Privacy Policy** for your ChatGPT Prompt Manager Chrome Extension that you can add to your GitHub repository. This policy is designed to explain how your extension handles user data and its compliance with privacy practices.
-
----
-
-## Privacy Policy for ChatGPT Prompt Manager Chrome Extension
+## Privacy Policy
 
 **Last Updated:** 14/09/2024
 
