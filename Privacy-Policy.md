@@ -11,11 +11,12 @@ The ChatGPT Prompt Manager Chrome Extension ("the Extension") provides users wit
 The Extension does not collect, store, or transmit any personal data from users. All user-defined prompts are stored locally within the browser using the Chrome `storage.sync` API, which enables synchronization across devices when users are logged into their Chrome accounts. This data is only accessible by the user and is not transmitted or shared with any external servers or third-party services.
 
 #### Specifically:
-- **Prompts Data**: Any prompts saved by the user are stored locally and are synced across devices using the Chrome `storage.sync` API. This data is only accessible to the user within the Chrome browser and is not sent to any external parties.
-  
-- **Active Tab Permission**: The `activeTab` permission allows the Extension to interact with the active ChatGPT tab, injecting a dropdown of saved prompts for user convenience. This is only done within the active tab when the user is interacting with the ChatGPT interface.
 
-- **Downloads Permission**: The `downloads` permission is used solely to allow users to export their saved prompts to a CSV file. No data is collected during this process.
+- **Storage**: Any prompts saved by the user are stored locally and are synced across devices using the Chrome `storage.sync` API. This data is only accessible to the user within the Chrome browser and is not sent to any external parties.
+  
+- **Host permissions**: The `activeTab` permission allows the Extension to interact with the ChatGPT website, injecting a dropdown of saved prompts for user convenience. This is only done when the user is interacting with the ChatGPT interface.
+
+- **Tabs**: The `tabs` permission is used solely to allow users to click on the GitHub & donation links on the extension popup. 
 
 ### Data Sharing
 
@@ -28,9 +29,8 @@ The Extension stores user data locally using Chrome's secure `storage.sync` API.
 ### Permissions Used
 
 - **`storage` Permission**: This is used to store and sync user-defined prompts locally and across devices.
-- **`scripting` Permission**: This allows the Extension to inject a dropdown into the ChatGPT page for prompt management.
-- **`activeTab` Permission**: This is required to modify the active ChatGPT tab by injecting the prompt dropdown.
-- **`downloads` Permission**: This is needed to allow users to export their prompts as a CSV file.
+- **`tabs` Permission**: for the ability to open links in new tabs
+- **`host` Permission**: for access to ChatGPT url 
   
 These permissions are strictly used for the functionality of the Extension and do not result in the transmission of any personal data to external servers.
 
