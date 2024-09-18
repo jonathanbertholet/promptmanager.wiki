@@ -4,6 +4,7 @@
 * Consistent font & styling
 * Even more polished UI
 * Dark mode support
+* Open HTML page upon install with instructions - how to add, edit, remove prompts, etc. 
 
 Done : 
 * Slightly more polished UI
