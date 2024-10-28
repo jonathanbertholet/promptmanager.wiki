@@ -1,4 +1,3 @@
-I'll create comprehensive documentation for the Simple Prompt Manager Chrome extension.
 
 # Simple Prompt Manager Documentation
 
