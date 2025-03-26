@@ -12,11 +12,9 @@ The Extension does not collect, store, or transmit any personal data from users.
 
 #### Specifically:
 
-- **Storage**: Any prompts saved by the user are stored locally and are synced across devices using the Chrome `storage.sync` API. This data is only accessible to the user within the Chrome browser and is not sent to any external parties.
+- **Storage**: Any prompts saved by the user are stored locally. This data is only accessible to the user within the Chrome browser and is not sent to any external parties.
   
 - **Host permissions**: The `activeTab` permission allows the Extension to interact with the ChatGPT website, injecting a dropdown of saved prompts for user convenience. This is only done when the user is interacting with the ChatGPT interface.
-
-- **Tabs**: The `tabs` permission is used solely to allow users to click on the GitHub & donation links on the extension popup. 
 
 ### Data Sharing
 
@@ -24,13 +22,13 @@ The Extension does not share, sell, or otherwise distribute any personal data or
 
 ### Data Security
 
-The Extension stores user data locally using Chrome's secure `storage.sync` API. Chrome handles the security and privacy of this storage. There is no external server that stores or processes user data, meaning that no sensitive information is transmitted over the internet.
+The Extension stores user data locally using Chrome's secure `storage.local` API. Chrome handles the security and privacy of this storage. There is no external server that stores or processes user data, meaning that no sensitive information is transmitted over the internet.
 
 ### Permissions Used
 
-- **`storage` Permission**: This is used to store and sync user-defined prompts locally and across devices.
+- **`storage` Permission**: This is used to store and sync user-defined prompts locally.
 - **`tabs` Permission**: for the ability to open links in new tabs
-- **`host` Permission**: for access to ChatGPT url 
+- **`host` Permission**: for access to ChatGPT, and other supported LLMs 
   
 These permissions are strictly used for the functionality of the Extension and do not result in the transmission of any personal data to external servers.
 
@@ -49,7 +47,7 @@ If you have any questions or concerns about this Privacy Policy or the data prac
 ### Summary
 
 - **No personal data is collected**.
-- **All prompt data is stored locally** using Chrome's `storage.sync` API.
+- **All prompt data is stored locally** using Chrome's `storage.local` API.
 - **Permissions are used solely** for the functionality of the Extension, with no third-party access or data sharing.
 
 ---
